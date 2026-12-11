@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Uniabuja Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top">
+  <img src="./assets/images/logo.svg" class="logoimg">
+  <div class="logo">UNIABUJA RESTAURANT!!!</div>
+  <div class="slogan">Amazing and Delicious Food - Come Eat Here</div>
+  <div class="menubar">
+    <div class="menuitem" onclick="goTo('home')">Home</div>
+    <div class="menuitem" onclick="goTo('menu')">Menus</div>
+    <div class="menuitem" onclick="goTo('about')">About Us</div>
+    <div class="menuitem" onclick="goTo('reserve')">Book</div>
+    <div class="menuitem" onclick="goTo('contact')">Contact</div>
+  </div>
+</div>
+
+<div class="body" id="home">
+  <img src="./assets/images/hero-slider-1.jpg" class="photo">
+  <div class="bigtext">WELCOME TO UNIABUJA RESTAURANT</div>
+  <div class="text">For the love of delicious food. Come with family and feel the joy of mouthwatering food.</div>
+  <div class="redbutton" onclick="goTo('menu')">VIEW OUR MENU</div>
+  <div class="text small">Open daily 8.00 am to 10.00 pm</div>
+
+  <div class="line"></div>
+
+  <div class="bigtext" id="about">About Us</div>
+  <img src="./assets/images/about-banner.jpg" class="photo">
+  <div class="text">Uniabuja Restaurant is a family restaurant located in Gwagwalada, Abuja. We serve breakfast, lunch, dinner and drinks. Our chefs cook every dish fresh. Lorem ipsum dolor sit amet, this is our story and we like it.</div>
+  <div class="text">Book through call: +234-123-123456</div>
+
+  <div class="line"></div>
+
+  <div class="bigtext" id="menu">Our Menu</div>
+  <img src="./assets/images/special-dish-banner.jpg" class="photo">
+  <div class="filters">
+    <div class="redbutton" onclick="showType('all')">All</div>
+    <div class="redbutton" onclick="showType('starter')">Starters</div>
+    <div class="redbutton" onclick="showType('main')">Mains</div>
+  </div>
+
+  <div class="dish" data-type="starter">
+    <img src="./assets/images/menu-1.png" class="dishimg">
+    <div class="dishname">Beef Suya</div>
+    <div class="price">₦2500.50</div>
+    <div class="text small">Tomatoes, green bell pepper, cucumber, onion, olives and feta cheese.</div>
+  </div>
+  <div class="dish" data-type="main">
+    <img src="./assets/images/menu-2.png" class="dishimg">
+    <div class="dishname">Shawarma</div>
+    <div class="price">₦4000.00</div>
+    <div class="text small">Vegetables, cheeses, ground meats and tomato sauce.</div>
+  </div>
+  <div class="dish" data-type="starter">
+    <img src="./assets/images/menu-5.png" class="dishimg">
+    <div class="dishname">Jollof Rice</div>
+    <div class="price">₦2500.00</div>
+    <div class="text small">Avocados with crab meat, red onion and stuffed bell pepper.</div>
+  </div>
+  <div class="dish" data-type="main">
+    <img src="./assets/images/menu-4.png" class="dishimg">
+    <div class="dishname">Amala and Ewedu</div>
+    <div class="price">₦3900.00 NEW!!</div>
+    <div class="text small">Wagyu beef with vegetables and spices.</div>
+  </div>
+  <div class="dish" data-type="main">
+    <img src="./assets/images/menu-6.png" class="dishimg">
+    <div class="dishname">Yam and Egg </div>
+    <div class="price">₦4900.00</div>
+    <div class="text small">Fresh fish with vegetables, cheeses and seasonings.</div>
+  </div>
+
+  <div class="line"></div>
+
+  <div class="bigtext">What People Say</div>
+  <img src="./assets/images/testi-avatar.jpg" class="avatar">
+  <div class="text">"The food was extraordinary." - David Johnson</div>
+
+  <div class="line"></div>
+
+  <div class="bigtext" id="reserve">Book A Table</div>
+  <div class="text">Your name:</div>
+  <input type="text" id="pname">
+  <div class="text">Number of people:</div>
+  <input type="text" id="people">
+  <div class="text">Time:</div>
+  <input type="text" id="ptime">
+  <div class="redbutton" onclick="bookTable()">BOOK NOW</div>
+  <div class="message" id="msg"></div>
+
+  <div class="line"></div>
+
+  <div class="bigtext" id="contact">Contact Us</div>
+  <div class="text">Restaurant St, Gwagwalada 916789, Abuja</div>
+  <div class="text">Phone: +234-123-123456</div>
+  <div class="text">Email: booking@food.com</div>
+  <div class="text">Lunch: 11.00 am - 2.30 pm / Dinner: 5.00 pm - 10.00 pm</div>
+</div>
+
+<div class="bottom">
+  <div>Copyright 2026 Food. All Rights Reserved.</div>
+  <div>You are visitor number: <span id="visitors">0</span></div>
+  <div class="uplink" onclick="goTo('home')">[ Go to top ]</div>
+</div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
+
