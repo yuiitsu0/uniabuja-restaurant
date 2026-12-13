@@ -1,28 +1,74 @@
-Grilli - Amazing & Delicious Food
+Uni-Cuisine - Amazing & Delicious Food
 
-This is a Restaurant html template made by codewithsadee
+A fully responsive, accessible Nigerian restaurant website built with semantic HTML, CSS and JavaScript.
+
+
+
+#---------- META ----------#
+
+title = Uni-Cuisine - Amazing & Delicious Food
+
+meta description = Uni-Cuisine - a fully responsive, accessible Nigerian restaurant website built with semantic HTML, CSS and JavaScript.
+
+favicon = ./favicon.svg
+
+fonts = DM Sans 400;700 / Forum
+
+css = ./assets/css/style.css
+
+preload images = ./assets/images/hero-slider-1.jpg
+preload images = ./assets/images/hero-slider-2.jpg
+preload images = ./assets/images/hero-slider-3.jpg
+
+
+
+#---------- PAGE LINKS (updated 13 Dec 2026) ----------#
+
+menu page = ./view-menu.html
+
+hero "View Our Menu" (3 slides) = ./view-menu.html
+
+service "View Menu" (Breakfast) = ./view-menu.html#breakfast
+service "View Menu" (Appetizers) = ./view-menu.html#appetizers
+service "View Menu" (Drinks) = ./view-menu.html#drinks
+
+special dish "View All Menu" = ./view-menu.html
+menu section "View All Menu" = ./view-menu.html
+
+navbar + footer "Menus" = ./view-menu.html
+
+reservation section id = reservation (used by ./index.html#reservation)
+
+
+
+#---------- PRELOADER ----------#
+
+UNI-CUISINE
 
 
 
 #---------- TOP BAR ----------#
 
 <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
-Restaurant St, Delicious City, London 9578, UK
+Uni-Cuisine St, Delicious City, Abuja, Nigeria
 
 <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
 Daily : 8.00 am to 10.00 pm
 
 <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
-+1 123 456 7890
+href = tel:09058287426
+09058287426
 
 <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
-booking@restaurant.com
+href = mailto:booking@uni-cuisine.com
+booking@uni-cuisine.com
 
 
 
 #---------- HEADER ----------#
 
-alt = Grilli - Home
+src = ./assets/images/logo.svg (160 x 50)
+alt = Uni-Cuisine - Home
 
 aria-label = close menu
 <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
@@ -35,15 +81,16 @@ Contact
 
 Visit Us
 
-Restaurant St, Delicious City,
-London 9578, UK
+Uni-Cuisine St, Delicious City,
+Abuja, Nigeria
 
 Open: 9.30 am - 2.30pm
 
-booking@grilli.com
+booking@uni-cuisine.com
 
 Booking Request
-+88-123-123456
+
+09058287426
 
 Find A Table
 
@@ -52,6 +99,8 @@ aria-label = open menu
 
 
 #---------- HERO ----------#
+
+src = ./assets/images/hero-slider-1.jpg (1880 x 950)
 
 Tradational & Hygine
 
@@ -62,15 +111,27 @@ Come with family & feel the joy of mouthwatering food
 
 View Our Menu
 
+src = ./assets/images/hero-slider-2.jpg (1880 x 950)
+
 delightful experience
 
 Flavors Inspired by
 the Seasons
 
+Come with family & feel the joy of mouthwatering food
+
+View Our Menu
+
+src = ./assets/images/hero-slider-3.jpg (1880 x 950)
+
 amazing & delicious
 
 Where every flavor
 tells a story
+
+Come with family & feel the joy of mouthwatering food
+
+View Our Menu
 
 aria-label = slide to previous
 <ion-icon name="chevron-back"></ion-icon>
@@ -78,6 +139,7 @@ aria-label = slide to previous
 aria-label = slide to next
 <ion-icon name="chevron-forward"></ion-icon>
 
+src = ./assets/images/hero-icon.png (48 x 48)
 alt = booking icon
 
 Book A Table
@@ -92,15 +154,28 @@ We Offer Top Notch
 
 Lorem Ipsum is simply dummy text of the printing and typesetting industry lorem Ipsum has been the industrys standard dummy text ever.
 
+src = ./assets/images/service-1.jpg (285 x 336)
 alt = Breakfast
 
 Breakfast
 View Menu
 
+src = ./assets/images/service-2.jpg (285 x 336)
+alt = Appetizers
+
 Appetizers
+View Menu
+
+src = ./assets/images/service-3.jpg (285 x 336)
+alt = Drinks
 
 Drinks
+View Menu
 
+src = ./assets/images/shape-1.png (246 x 412)
+alt = shape
+
+src = ./assets/images/shape-2.png (343 x 345)
 alt = shape
 
 
@@ -115,94 +190,128 @@ Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem I
 
 Book Through Call
 
-+80 (400) 123 4567
+09058287426
 
 Read More
 
+src = ./assets/images/about-banner.jpg (570 x 570)
 alt = about banner
+
+src = ./assets/images/about-abs-image.jpg (285 x 285)
+alt = (empty / decorative)
+
+src = ./assets/images/badge-2.png (133 x 134)
+alt = (empty / decorative)
+
+src = ./assets/images/shape-3.png (197 x 194)
+alt = (empty / decorative)
 
 
 
 #---------- SPECIAL DISH ----------#
 
+src = ./assets/images/special-dish-banner.jpg (940 x 900)
 alt = special dish
 
+src = ./assets/images/badge-1.png (28 x 41)
 alt = badge
 
 Special Dish
 
-Lobster Tortellini
+Smoky Party Jollof
 
-Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the industrys standard dummy text ever since the when an unknown printer took a galley of type.
+Long-grain parboiled rice slow-cooked in rich smoky tomato, scotch bonnet, and red bell pepper sauce, served with spiced grilled chicken and sweet fried plantain.
 
-$40.00
-$20.00
+₦18,500
+₦12,500
 
 View All Menu
 
+src = ./assets/images/shape-4.png (179 x 359)
+alt = (empty / decorative)
+
+src = ./assets/images/shape-9.png (351 x 462)
+alt = (empty / decorative)
 
 
-#---------- MANU ----------#
+
+#---------- MENU ----------#
 
 Special Selection
 
 Delicious Menu
 
 1.
-alt = Greek Salad
-Greek Salad
+src = ./assets/images/menu-1.png (100 x 100)
+alt = Smoky Jollof Rice
+Smoky Jollof Rice
 
 Seasonal
-$25.50
-Tomatoes, green bell pepper, sliced cucumber onion, olives, and feta cheese.
+₦9,500
+Long-grain rice simmered in roasted tomato, red bell pepper, and scotch bonnet stew with grilled turkey and dodo.
 
 2.
-alt = Lasagne
-Lasagne
+src = ./assets/images/menu-2.png (100 x 100)
+alt = Pounded Yam & Egusi
+Pounded Yam & Egusi
 
-$40.00
-Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices
+₦11,000
+Smooth pounded yam paired with rich melon seed soup, ugu leaves, stockfish, and tender assorted beef.
 
 3.
-alt = Butternut Pumpkin
-Butternut Pumpkin
+src = ./assets/images/menu-3.png (100 x 100)
+alt = Catfish Pepper Soup
+Catfish Pepper Soup
 
-$10.00
-Typesetting industry lorem Lorem Ipsum is simply dummy text of the priand.
+₦8,500
+Aromatic spicy broth infused with uda, uziza, scent leaf, and calabash nutmeg, simmered with fresh catfish.
 
 4.
-alt = Tokusen Wagyu
-Tokusen Wagyu
+src = ./assets/images/menu-4.png (100 x 100)
+alt = Beef Suya Platter
+Beef Suya Platter
 
 New
-$39.00
-Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices.
+₦7,500
+Char-grilled thinly sliced beef skewers coated in roasted yaji peanut spice with red onions and tomatoes.
 
 5.
-alt = Olivas Rellenas
-Olivas Rellenas
+src = ./assets/images/menu-5.png (100 x 100)
+alt = Ofada Rice & Ayamase
+Ofada Rice & Ayamase
 
-$25.00
-Avocados with crab meat, red onion, crab salad stuffed red bell pepper and green bell pepper.
+₦12,000
+Unpolished Ofada rice served with green pepper designer stew, bleached palm oil, locust beans, and boiled egg.
 
 6.
-alt = Opu Fish
-Opu Fish
+src = ./assets/images/menu-6.png (100 x 100)
+alt = Amala & Ewedu Gbegiri
+Amala & Ewedu Gbegiri
 
-$49.00
-Vegetables, cheeses, ground meats, tomato sauce, seasonings and spices
+₦10,500
+Classic yam flour swallow served with silky ewedu and spiced bean gbegiri soup, topped with braised goat meat.
 
 During winter daily from 7:00 pm to 9:00 pm
 
 View All Menu
 
+src = ./assets/images/shape-5.png (921 x 1036)
+alt = shape
+
+src = ./assets/images/shape-6.png (343 x 345)
+alt = shape
+
 
 
 #---------- TESTIMONIALS ----------#
 
+background = ./assets/images/testimonial-bg.jpg
+
 ”
+
 I wanted to thank you for inviting me down for that amazing dinner the other night. The food was extraordinary.
 
+src = ./assets/images/testi-avatar.jpg (100 x 100)
 alt = Sam Jhonson
 Sam Jhonson
 
@@ -210,10 +319,11 @@ Sam Jhonson
 
 #---------- RESERVATION ----------#
 
+id = reservation
+
 Online Reservation
 
-Booking request
-+88-123-123456
+Booking request 09058287426
 or fill out the order form
 
 placeholder = Your Name
@@ -235,22 +345,38 @@ placeholder = Phone Number
 
 <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
 08 : 00 am
+09 : 00 am
+10 : 00 am
+11 : 00 am
+12 : 00 am
+01 : 00 pm
+02 : 00 pm
+03 : 00 pm
+04 : 00 pm
+05 : 00 pm
+06 : 00 pm
+07 : 00 pm
+08 : 00 pm
+09 : 00 pm
+10 : 00 pm
 <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
 
 placeholder = Message
 
 Book A Table
 
+background = ./assets/images/form-pattern.png
+
 Contact Us
 
 Booking Request
 
-+88-123-123456
+09058287426
 
 Location
 
-Restaurant St, Delicious City,
-London 9578, UK
+Uni-Cuisine St, Delicious City,
+Abuja, Nigeria
 
 Lunch Time
 
@@ -270,16 +396,35 @@ Why Choose Us
 
 Our Strength
 
+src = ./assets/images/features-icon-1.png (100 x 80)
 alt = icon
 
 Hygienic Food
 Lorem Ipsum is simply dummy printing and typesetting.
 
+src = ./assets/images/features-icon-2.png (100 x 80)
+alt = icon
+
 Fresh Environment
+Lorem Ipsum is simply dummy printing and typesetting.
+
+src = ./assets/images/features-icon-3.png (100 x 80)
+alt = icon
 
 Skilled Chefs
+Lorem Ipsum is simply dummy printing and typesetting.
+
+src = ./assets/images/features-icon-4.png (100 x 80)
+alt = icon
 
 Event & Party
+Lorem Ipsum is simply dummy printing and typesetting.
+
+src = ./assets/images/shape-7.png (208 x 178)
+alt = shape
+
+src = ./assets/images/shape-8.png (120 x 115)
+alt = shape
 
 
 
@@ -289,17 +434,26 @@ Recent Updates
 
 Upcoming Event
 
+src = ./assets/images/event-1.jpg (350 x 450)
 alt = Flavour so good you’ll try to eat with your eyes.
 
-15/09/2022
+15/09/2026
 Food, Flavour
 Flavour so good you’ll try to eat with your eyes.
 
-08/09/2022
-Healthy Food
+src = ./assets/images/event-2.jpg (350 x 450)
+alt = Flavour so good you’ll try to eat with your eyes.
 
-03/09/2022
+08/09/2026
+Healthy Food
+Flavour so good you’ll try to eat with your eyes.
+
+src = ./assets/images/event-3.jpg (350 x 450)
+alt = Flavour so good you’ll try to eat with your eyes.
+
+03/09/2026
 Recipie
+Flavour so good you’ll try to eat with your eyes.
 
 View Our Blog
 
@@ -307,13 +461,16 @@ View Our Blog
 
 #---------- FOOTER ----------#
 
-alt = grilli home
+background = ./assets/images/footer-bg.jpg
 
-Restaurant St, Delicious City, London 9578, UK
+src = ./assets/images/logo.svg (160 x 50)
+alt = Uni-Cuisine home
 
-booking@grilli.com
+Uni-Cuisine St, Delicious City, Abuja, Nigeria
 
-Booking Request : +88-123-123456
+booking@uni-cuisine.com
+
+Booking Request : 09058287426
 
 Open : 09:00 am - 01:00 pm
 
@@ -339,11 +496,11 @@ Twitter
 Youtube
 Google Map
 
-&copy; 2022 Grilli. All Rights Reserved | Crafted by
+&copy; 2026 Uni-Cuisine. All Rights Reserved | Crafted by
 
-https://github.com/codewithsadee
+https://github.com/your-username
 
-codewithsadee
+Code with Farid
 
 
 
@@ -355,92 +512,9 @@ aria-label = back to top
 
 
 
-#---------- MENU PAGE ----------#
+#---------- SCRIPTS ----------#
 
+js = ./assets/js/script.js
 
-Delicious & Amazing
-Our Menu
-
-Special Offer
-Best Special Menu
-
-alt = Greek Salad
-Greek Salad
-Avocados with crab meat, red onion, crab salad red bell pepper...
-$39.00
-
-alt = Tokusen Wagyu
-Tokusen Wagyu
-Tomatoes, green bell pepper, sliced cucumber onion, olives...
-$45.00
-
-alt = Butternut Pumpkin
-Butternut Pumpkin
-Avocados with crab meat, red onion, crab salad stuffed bell pepper...
-$15.00
-
-alt = Opu Fish
-Opu Fish
-Vegetables, cheeses, ground meats, tomato sauce, seasonings...
-$12.00
-
-alt = Greek Salad
-Greek Salad
-Avocados with crab meat, red onion, crab salad red bell pepper...
-$39.00
-
-alt = Tokusen Wagyu
-Tokusen Wagyu
-Tomatoes, green bell pepper, sliced cucumber onion, olives...
-$45.00
-
-alt = Butternut Pumpkin
-Butternut Pumpkin
-Avocados with crab meat, red onion, crab salad stuffed bell pepper...
-$15.00
-
-alt = Opu Fish
-Opu Fish
-Vegetables, cheeses, ground meats, tomato sauce, seasonings...
-$12.00
-
-
-alt = feature banner
-
-Chef Selection
-Lobster Tortellini
-
-Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the industrys standard dummy text ever since.
-
-$40.00
-$20.00
-
-
-
-#---------- MENU PAGE ----------#
-
-Our Story
-About Us
-
-Who We Are
-
-A modern restaurant with a menu that will make your mouth water. Servicing delicious food 
-since 45 years.
-Enjoy our seasonal menu and experience the beauty of naturalness
-Lorem Ipsum is simply dummy text of the printingand typesetting industry lorem Ipsum has been the industrys standard dummy text ever since the when an unknown printer took a galley of type and scrambled it to make a type specimen book It has survived.
-
-Andrew Joe - Founder
-
-Lunch Time
-Monday to Sunday
-11.00 am - 2.30pm
-
-Dinner Time
-Monday to Sunday
-5.30 pm - 11.30 pm
-
-Contact Us
-Restaurant St, Delicious City, London 9578, UK
-
-+88-123-123456
-reservation@restro.com
+ionicons = https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js
+ionicons (nomodule) = https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js

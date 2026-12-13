@@ -3,7 +3,77 @@
 \*-----------------------------------*/
 
 /**
- * copyright 2022 codewithsadee
+ * copyright 2026 codewithsadee (original Grilli template) | semantic rebuild by Group 5 (2026)
+ */
+
+
+
+/*-----------------------------------*\
+  #RESPONSIVE UPDATE - 13 Dec 2026
+\*-----------------------------------*/
+
+/**
+ * Plain CSS only - no framework was added.
+ *
+ * The stylesheet keeps its mobile-first cascade (min-width media queries).
+ * This pass audited the layout from 280px to 3440px wide, including
+ * landscape phones and short laptop windows, and closed the gaps found.
+ *
+ * WHAT CHANGED
+ * 1. Base size: html font-size is now 62.5% instead of 10px. With the
+ *    default browser size this is still 10px, but it now scales with the
+ *    user's text-size setting instead of ignoring it.
+ * 2. Scrolling: body no longer uses the deprecated `overflow: overlay`
+ *    (unsupported in Firefox, which could leave the page unscrollable).
+ *    `.loaded` uses overflow-y: auto / overflow-x: hidden. The stray
+ *    `height: 300vh` became `min-height: 100vh` so tall screens do not
+ *    get empty scroll space.
+ * 3. Images: `img { max-width: 100% }` prevents artwork from widening
+ *    the page beyond the viewport on any screen.
+ * 4. Preloader: the wordmark cannot wrap at its hyphen (nowrap) and its
+ *    letter-spacing shrinks below 480px so "UNI-CUISINE" never clips.
+ * 5. Hero: uses 100svh where supported so mobile browser bars do not
+ *    make the section jump. Under 620px of height it switches to a flow
+ *    layout; the old absolute slider clipped the content in landscape.
+ * 6. Small phones (<= 359px): compact button padding and gutters.
+ * 7. Topbar (>= 992px): fluid gaps and an ellipsis on the address so a
+ *    larger user font size cannot force the bar to wrap/overlap header.
+ * 8. Motion: prefers-reduced-motion disables animations and transitions.
+ *
+ * BREAKPOINT MAP
+ * max-width 479px   - preloader tracking
+ * max-width 359px   - compact phone spacing
+ * min-width 575px   - topbar appears, larger body copy
+ * min-width 768px   - two-column grids, hero arrows, 2-column footer
+ * min-width 992px   - three-column grids, split dish/reservation, topbar
+ * min-width 1200px  - desktop nav, 1200px container cap
+ * min-width 1400px  - decorative shapes and wide spacing
+ * max-height 620px  - flow hero for landscape phones / short windows
+ * prefers-reduced-motion - motion off
+ *
+ * The 1200px content cap is intentional; large screens keep comfortable
+ * line lengths rather than stretching the design edge to edge.
+ */
+
+
+
+/*-----------------------------------*\
+  #VIEW MENU PAGE - 13 Dec 2026
+\*-----------------------------------*/
+
+/**
+ * The new view-menu.html page reuses the existing header, footer, .menu and
+ * .menu-card components. These are the only additions it needs:
+ *
+ * 1. .page-hero      - compact banner at the top of the menu page. Uses the
+ *                      same .section-subtitle / .display-1 typography and a
+ *                      dark overlay so the photo behind it stays readable.
+ * 2. .page-hero-nav  - inline category links (Breakfast, Appetizers, Mains,
+ *                      Drinks) so visitors can jump around the page.
+ * 3. .menu[id]       - scroll margin so the fixed header does not cover the
+ *                      category heading after a jump link is clicked.
+ * 4. .menu-cta       - a short "Reserve Your Table" closing section that
+ *                      links back to index.html#reservation.
  */
 
 
@@ -148,7 +218,10 @@ a {
   text-decoration: none;
 }
 
-img { height: auto; }
+img {
+  height: auto;
+  max-width: 100%;
+}
 
 input,
 button,
@@ -171,7 +244,7 @@ button { cursor: pointer; }
 address { font-style: normal; }
 
 html {
-  font-size: 10px;
+  font-size: 62.5%;
   scroll-behavior: smooth;
 }
 
@@ -183,10 +256,13 @@ body {
   font-weight: var(--weight-regular);
   line-height: var(--lineHeight-5);
   overflow: hidden;
-  height: 300vh;
+  min-height: 100vh;
 }
 
-body.loaded { overflow: overlay; }
+body.loaded {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
 
 body.nav-active { overflow: hidden; }
 
@@ -568,6 +644,7 @@ body.nav-active { overflow: hidden; }
   text-transform: uppercase;
   letter-spacing: 16px;
   padding-inline-start: 16px;
+  white-space: nowrap;
   -webkit-text-fill-color: transparent;
   background-clip: text;
   -webkit-background-clip: text;
@@ -782,6 +859,12 @@ body.nav-active { overflow: hidden; }
   min-height: 100vh;
   overflow: hidden;
   z-index: 1;
+}
+
+@supports (height: 100svh) {
+
+  .hero { min-height: 100svh; }
+
 }
 
 .hero .slider-item {
@@ -1115,6 +1198,68 @@ body.nav-active { overflow: hidden; }
 .menu .shape-3 {
   bottom: 0;
   right: 0;
+}
+
+
+
+
+
+
+/*-----------------------------------*\
+  #MENU PAGE
+\*-----------------------------------*/
+
+.page-hero {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: clamp(480px, 60vh, 640px);
+  padding-block: 190px 110px;
+  background-color: var(--smoky-black-2);
+  overflow: hidden;
+  z-index: 1;
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(180deg, var(--black-alpha-80), hsla(40, 12%, 5%, 0.75));
+  z-index: -1;
+}
+
+.page-hero .section-subtitle::after { margin-block: 14px 20px; }
+
+.page-hero-title { margin-block-end: 24px; }
+
+.page-hero-text {
+  max-width: 560px;
+  margin-inline: auto;
+  color: var(--quick-silver);
+}
+
+.page-hero-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 28px;
+  margin-block-start: 30px;
+}
+
+.menu[id] { scroll-margin-block-start: 150px; }
+
+.menu-cta .section-text {
+  max-width: 520px;
+  margin-block: 0 30px;
+  margin-inline: auto;
+}
+
+@media (min-width: 575px) {
+
+  .page-hero { padding-block-start: 220px; }
+
+  .menu[id] { scroll-margin-block-start: 200px; }
+
 }
 
 
@@ -1771,6 +1916,16 @@ textarea.input-field {
 
   .topbar .item-2 { margin-inline-end: auto; }
 
+  .topbar .container { gap: clamp(10px, 1.6vw, 30px); }
+
+  .topbar-item:first-child { min-width: 0; }
+
+  .topbar-item:first-child .span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
 
 
   /**
@@ -2138,6 +2293,147 @@ textarea.input-field {
   .features .shape-2 {
     bottom: 80px;
     left: 0;
+  }
+
+}
+
+
+
+
+
+
+/*-----------------------------------*\
+  #RESPONSIVE EDGE CASES
+\*-----------------------------------*/
+
+/**
+ * responsive for smaller than 480px screen
+ *
+ * the preloader wordmark is wider than a phone when it keeps the desktop
+ * 16px tracking, so reduce the type size and tracking on small screens.
+ */
+
+@media (max-width: 479px) {
+
+  .preload .text {
+    font-size: calc(1.8rem + 2.4vw);
+    letter-spacing: 10px;
+    padding-inline-start: 10px;
+  }
+
+}
+
+
+
+
+
+
+/**
+ * responsive for smaller than 360px screen
+ *
+ * compact phone spacing so long labels (buttons, section subtitles) keep
+ * their breathing room without wrapping or overflowing the container.
+ */
+
+@media (max-width: 359px) {
+
+  .header .container { padding-inline: 14px; }
+
+  .navbar { padding-inline: 22px; }
+
+  .btn {
+    padding-inline: 32px;
+    letter-spacing: 2px;
+  }
+
+  .section-subtitle { letter-spacing: var(--letterSpacing-3); }
+
+  .hero-btn {
+    width: 96px;
+    height: 96px;
+  }
+
+}
+
+
+
+
+
+
+/**
+ * responsive for short viewports (landscape phones / short windows)
+ *
+ * the hero slide is absolutely positioned inside a 100vh box, so at short
+ * heights its content is taller than the section and gets clipped by
+ * overflow: hidden. Below 620px of height the active slide returns to
+ * normal flow, which lets the hero grow and keeps every line reachable.
+ */
+
+@media (max-height: 620px) {
+
+  .hero {
+    height: auto;
+    min-height: 100vh;
+    padding-block: 0;
+  }
+
+  .hero .slider-item {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    height: auto;
+    min-height: 100vh;
+    display: none;
+    padding-block: 190px 70px;
+  }
+
+  @supports (height: 100svh) {
+
+    .hero,
+    .hero .slider-item { min-height: 100svh; }
+
+  }
+
+  .hero .slider-item.active { display: grid; }
+
+  .hero-btn {
+    transform: scale(0.5);
+    bottom: 10px;
+    right: 10px;
+  }
+
+}
+
+@media (max-height: 620px) and (max-width: 574px) {
+
+  .hero .slider-item { padding-block-start: 150px; }
+
+}
+
+
+
+
+
+
+/**
+ * reduced motion
+ *
+ * respect the operating-system setting instead of forcing the slider,
+ * preloader, shapes and hover transitions on every visitor.
+ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html { scroll-behavior: auto; }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 
 }

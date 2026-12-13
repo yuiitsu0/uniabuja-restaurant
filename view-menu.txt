@@ -1,0 +1,294 @@
+Uni-Cuisine - Our Menu
+
+Dedicated menu page added 13 Dec 2026. This file documents the page content and
+the links that connect it to index.html.
+
+Page file = ./view-menu.html
+Design files = ./assets/css/style.css (existing components + new .page-hero)
+Scripts = ./assets/js/script.js (hero slider block is guarded for this page)
+
+Updated 13 Dec 2026: addresses use Abuja, the footer year is 2026 and the
+credit reads "Code with Farid" with a placeholder GitHub link.
+
+
+
+#---------- META ----------#
+
+title = Our Menu - Uni-Cuisine
+
+meta description = Explore the full Uni-Cuisine menu - Nigerian breakfast, appetizers, main dishes and drinks.
+
+favicon = ./favicon.svg
+
+fonts = DM Sans 400;700 / Forum
+
+css = ./assets/css/style.css
+
+preload image = ./assets/images/special-dish-banner.jpg
+
+
+
+#---------- PAGE STRUCTURE ----------#
+
+Same chrome as index.html:
+- preloader
+- topbar
+- header (Menus link marked active)
+- footer
+- back to top
+- script.js + ionicons
+
+New on this page:
+- .page-hero banner
+- category jump links
+- four .menu sections
+- a closing reservation call-to-action
+
+Category ids:
+- #breakfast
+- #appetizers
+- #mains
+- #drinks
+
+
+
+#---------- MENU BANNER ----------#
+
+background = ./assets/images/special-dish-banner.jpg
+
+subtitle = Uni-Cuisine Kitchen
+
+title = Our Menu
+
+text = From sunrise plates to smoky party jollof, every dish is cooked fresh with Nigerian spices, family recipes and a little bit of love.
+
+category links:
+- Breakfast = #breakfast
+- Appetizers = #appetizers
+- Main Dishes = #mains
+- Drinks = #drinks
+
+
+
+#---------- BREAKFAST (#breakfast) ----------#
+
+subtitle = Sunrise Plates
+title = Breakfast
+
+1.
+src = ./assets/images/menu-1.png (100 x 100)
+alt = Akara & Warm Pap
+Akara & Warm Pap
+badge = Vegan
+₦3,500
+Golden bean cakes fried with onions and scotch bonnet, served with silky fermented corn pap.
+
+2.
+src = ./assets/images/menu-2.png (100 x 100)
+alt = Yam & Egg Sauce
+Yam & Egg Sauce
+₦4,500
+Boiled yam rounds topped with peppered tomato and egg sauce, finished with fresh parsley.
+
+3.
+src = ./assets/images/menu-3.png (100 x 100)
+alt = Masa & Pepper Soup
+Masa & Pepper Soup
+₦5,000
+Northern-style fermented rice cakes paired with a warm, gingery beef pepper soup.
+
+4.
+src = ./assets/images/menu-4.png (100 x 100)
+alt = Agege Bread & Omelette
+Agege Bread & Omelette
+₦4,000
+Thick-cut Agege bread toasted in butter with a three-egg omelette, sausage, and ata rodo.
+
+
+
+#---------- APPETIZERS (#appetizers) ----------#
+
+subtitle = Small Chops & Starters
+title = Appetizers
+
+1.
+src = ./assets/images/menu-4.png (100 x 100)
+alt = Beef Suya Platter
+Beef Suya Platter
+badge = New
+₦7,500
+Char-grilled thinly sliced beef skewers coated in roasted yaji peanut spice with red onions and tomatoes.
+
+2.
+src = ./assets/images/menu-3.png (100 x 100)
+alt = Catfish Pepper Soup
+Catfish Pepper Soup
+₦8,500
+Aromatic spicy broth infused with uda, uziza, scent leaf, and calabash nutmeg, simmered with fresh catfish.
+
+3.
+src = ./assets/images/menu-5.png (100 x 100)
+alt = Asun - Peppered Goat
+Asun - Peppered Goat
+badge = Spicy
+₦8,000
+Smoked goat meat tossed in a fiery blend of habanero, onion, and bell pepper.
+
+4.
+src = ./assets/images/menu-1.png (100 x 100)
+alt = Small Chops Platter
+Small Chops Platter
+₦6,000
+A shareable mix of puff-puff, samosa, spring rolls, and peppered gizzard with a dipping sauce.
+
+
+
+#---------- MAIN DISHES (#mains) ----------#
+
+subtitle = The Main Event
+title = Main Dishes
+
+1.
+src = ./assets/images/menu-1.png (100 x 100)
+alt = Smoky Jollof Rice
+Smoky Jollof Rice
+badge = Seasonal
+₦9,500
+Long-grain rice simmered in roasted tomato, red bell pepper, and scotch bonnet stew with grilled turkey and dodo.
+
+2.
+src = ./assets/images/menu-2.png (100 x 100)
+alt = Pounded Yam & Egusi
+Pounded Yam & Egusi
+₦11,000
+Smooth pounded yam paired with rich melon seed soup, ugu leaves, stockfish, and tender assorted beef.
+
+3.
+src = ./assets/images/menu-5.png (100 x 100)
+alt = Ofada Rice & Ayamase
+Ofada Rice & Ayamase
+₦12,000
+Unpolished Ofada rice served with green pepper designer stew, bleached palm oil, locust beans, and boiled egg.
+
+4.
+src = ./assets/images/menu-6.png (100 x 100)
+alt = Amala & Ewedu Gbegiri
+Amala & Ewedu Gbegiri
+₦10,500
+Classic yam flour swallow served with silky ewedu and spiced bean gbegiri soup, topped with braised goat meat.
+
+5.
+src = ./assets/images/menu-6.png (100 x 100)
+alt = Efo Riro & Semolina
+Efo Riro & Semolina
+₦10,000
+Rich spinach stew cooked with palm oil, locust beans, smoked fish, and assorted meat, served with semolina.
+
+6.
+src = ./assets/images/menu-5.png (100 x 100)
+alt = Seafood Fried Rice
+Seafood Fried Rice
+badge = Chef's Pick
+₦13,500
+Wok-tossed rice with prawns, calamari, crab sticks, sweet corn, and a touch of soy and ginger.
+
+
+
+#---------- DRINKS (#drinks) ----------#
+
+subtitle = Something Chilled
+title = Drinks
+
+1.
+src = ./assets/images/menu-6.png (100 x 100)
+alt = Chilled Zobo
+Chilled Zobo
+badge = Chilled
+₦1,500
+Hibiscus drink brewed with ginger, pineapple, and cloves, served over ice.
+
+2.
+src = ./assets/images/menu-4.png (100 x 100)
+alt = Chapman
+Chapman
+₦2,500
+The classic Nigerian mocktail - blackcurrant, orange, lemon, bitters, and plenty of ice.
+
+3.
+src = ./assets/images/menu-1.png (100 x 100)
+alt = Palm Wine Jug
+Palm Wine (Jug)
+₦3,000
+Freshly tapped palm wine served chilled in a jug - best shared with friends.
+
+4.
+src = ./assets/images/menu-2.png (100 x 100)
+alt = Mango Smoothie
+Mango Smoothie
+₦2,500
+Ripe mango blended with yoghurt, honey, and a squeeze of lime.
+
+
+
+#---------- RESERVATION CTA ----------#
+
+subtitle = Hungry Yet?
+title = Reserve Your Table
+text = Book a table and let our kitchen take care of the rest. Walk-ins are welcome, but reservations always get the best seat in the house.
+href = ./index.html#reservation
+button = Book A Table
+
+
+
+#---------- HEADER / FOOTER LINKS ----------#
+
+logo = ./index.html
+
+Home = ./index.html
+Menus = ./view-menu.html (active)
+About Us = ./index.html#about
+Our Chefs = # (unchanged placeholder)
+Contact = ./index.html#reservation
+Find A Table = ./index.html#reservation
+
+footer Menus = ./view-menu.html
+footer Home = ./index.html
+footer About Us = ./index.html#about
+footer Contact = ./index.html#reservation
+social links = # (unchanged placeholders)
+
+footer copyright = &copy; 2026 Uni-Cuisine. All Rights Reserved | Crafted by Code with Farid
+footer credit link = https://github.com/your-username (placeholder, replace with your GitHub link)
+
+
+
+#---------- CSS NOTES ----------#
+
+Reused as-is:
+- .section, .container, .menu, .menu-card, .menu-text
+- .headline-1, .display-1, .title-3, .title-2, .label-1/.label-2
+- .btn, .btn-primary, .btn-secondary, .btn-text
+- .badge, .grid-list, .img-holder, .img-cover, .hover:card
+
+Added in style.css (#MENU PAGE block):
+- .page-hero (banner with dark overlay, clears the fixed header)
+- .page-hero-nav (category jump links)
+- .menu[id] scroll margin (header does not cover headings)
+- .menu-cta text width
+- >=575px banner/scroll-margin tweak
+
+Responsive behaviour: all existing breakpoints (575 / 768 / 992 / 1200 /
+1400px) apply automatically because the page uses the same components.
+
+
+
+#---------- SCRIPTS ----------#
+
+js = ./assets/js/script.js
+
+Change: the HERO SLIDER block is wrapped in a guard because this page has no
+[data-hero-slider]; without it the missing nodes throw and stop the rest of
+the script.
+
+ionicons = https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js
+ionicons (nomodule) = https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js

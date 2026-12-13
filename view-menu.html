@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<!--
+  - VIEW MENU PAGE - 13 Dec 2026
+  - Destination for every "View Menu", "View Our Menu" and "View All Menu"
+    button on index.html.
+  - Built from the existing template only: same preloader, topbar, header,
+    footer and .menu / .menu-card components, plus the small .page-hero
+    banner and category links added to style.css.
+  - Category ids for the home page service cards:
+    #breakfast - #appetizers - #mains - #drinks
+  -
+  - CONTENT UPDATE - 13 Dec 2026
+  -   Addresses now read Abuja instead of Lagos.
+  -   Footer year is 2026 and the credit is "Code with Farid" with a
+  -   placeholder GitHub link.
+-->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>Our Menu - Uni-Cuisine</title>
+  <meta name="title" content="Our Menu - Uni-Cuisine">
+  <meta name="description" content="Explore the full Uni-Cuisine menu - Nigerian breakfast, appetizers, main dishes and drinks.">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/special-dish-banner.jpg">
+
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #PRELOADER
+  -->
+
+  <aside class="preload" data-preaload aria-label="Loading">
+    <figure class="circle" aria-hidden="true"></figure>
+    <p class="text">UNI-CUISINE</p>
+  </aside>
+
+
+
+
+  <!-- 
+    - #TOP BAR
+  -->
+
+  <aside class="topbar" aria-label="Contact and hours">
+    <section class="container">
+
+      <address class="topbar-item">
+        <figure class="icon" aria-hidden="true">
+          <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+        </figure>
+
+        <p class="span">
+          Uni-Cuisine St, Delicious City, Abuja, Nigeria
+        </p>
+      </address>
+
+      <hr class="separator" aria-hidden="true">
+
+      <section class="topbar-item item-2" aria-label="Opening hours">
+        <figure class="icon" aria-hidden="true">
+          <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+        </figure>
+
+        <p class="span">Daily : <time>8.00 am</time> to <time>10.00 pm</time></p>
+      </section>
+
+      <a href="tel:09058287426" class="topbar-item link">
+        <figure class="icon" aria-hidden="true">
+          <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+        </figure>
+
+        <data class="span" value="09058287426">09058287426</data>
+      </a>
+
+      <hr class="separator" aria-hidden="true">
+
+      <a href="mailto:booking@uni-cuisine.com" class="topbar-item link">
+        <figure class="icon" aria-hidden="true">
+          <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+        </figure>
+
+        <data class="span" value="booking@uni-cuisine.com">booking@uni-cuisine.com</data>
+      </a>
+
+    </section>
+  </aside>
+
+
+
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <section class="container">
+
+      <a href="./index.html" class="logo">
+        <img src="./assets/images/logo.svg" width="160" height="50" alt="Uni-Cuisine - Home">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <button class="close-btn" aria-label="close menu" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+        <a href="./index.html" class="logo">
+          <img src="./assets/images/logo.svg" width="160" height="50" alt="Uni-Cuisine - Home">
+        </a>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="./index.html" class="navbar-link hover-underline">
+              <hr class="separator" aria-hidden="true">
+
+              <span class="span">Home</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./view-menu.html" class="navbar-link hover-underline active">
+              <hr class="separator" aria-hidden="true">
+
+              <span class="span">Menus</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./index.html#about" class="navbar-link hover-underline">
+              <hr class="separator" aria-hidden="true">
+
+              <span class="span">About Us</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#" class="navbar-link hover-underline">
+              <hr class="separator" aria-hidden="true">
+
+              <span class="span">Our Chefs</span>
+            </a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="./index.html#reservation" class="navbar-link hover-underline">
+              <hr class="separator" aria-hidden="true">
+
+              <span class="span">Contact</span>
+            </a>
+          </li>
+
+        </ul>
+
+        <section class="text-center" aria-label="Visit and booking details">
+          <p class="headline-1 navbar-title">Visit Us</p>
+
+          <address class="body-4">
+            Uni-Cuisine St, Delicious City, <br>
+            Abuja, Nigeria
+          </address>
+
+          <p class="body-4 navbar-text">Open: <time>9.30 am</time> - <time>2.30pm</time></p>
+
+          <a href="mailto:booking@uni-cuisine.com" class="body-4 sidebar-link">booking@uni-cuisine.com</a>
+
+          <hr class="separator" aria-hidden="true">
+
+          <p class="contact-label">Booking Request</p>
+
+          <a href="tel:09058287426" class="body-1 contact-number hover-underline">
+            09058287426
+          </a>
+        </section>
+
+      </nav>
+
+      <a href="./index.html#reservation" class="btn btn-secondary">
+        <span class="text text-1">Find A Table</span>
+
+        <span class="text text-2" aria-hidden="true">Find A Table</span>
+      </a>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+
+      <aside class="overlay" data-nav-toggler data-overlay aria-hidden="true"></aside>
+
+    </section>
+  </header>
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #MENU BANNER
+      -->
+
+      <section class="page-hero has-bg-image text-center"
+        style="background-image: url('./assets/images/special-dish-banner.jpg')" aria-labelledby="menu-page-title">
+        <section class="container">
+
+          <p class="section-subtitle label-2">Uni-Cuisine Kitchen</p>
+
+          <h1 class="display-1 page-hero-title" id="menu-page-title">Our Menu</h1>
+
+          <p class="body-2 page-hero-text">
+            From sunrise plates to smoky party jollof, every dish is cooked fresh with
+            Nigerian spices, family recipes and a little bit of love.
+          </p>
+
+          <nav class="page-hero-nav" aria-label="Menu categories">
+            <a href="#breakfast" class="btn-text label-2">Breakfast</a>
+            <a href="#appetizers" class="btn-text label-2">Appetizers</a>
+            <a href="#mains" class="btn-text label-2">Main Dishes</a>
+            <a href="#drinks" class="btn-text label-2">Drinks</a>
+          </nav>
+
+        </section>
+      </section>
+
+
+
+
+      <!-- 
+        - #BREAKFAST
+      -->
+
+      <section class="section menu" aria-labelledby="breakfast-label" id="breakfast">
+        <section class="container">
+
+          <p class="section-subtitle text-center label-2">Sunrise Plates</p>
+
+          <h2 class="headline-1 section-title text-center" id="breakfast-label">Breakfast</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Akara &amp; Warm Pap"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Akara &amp; Warm Pap</h3>
+
+                    <p class="badge label-1">Vegan</p>
+
+                    <data class="span title-2" value="3500">₦3,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Golden bean cakes fried with onions and scotch bonnet, served with silky fermented corn pap.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Yam &amp; Egg Sauce"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Yam &amp; Egg Sauce</h3>
+
+                    <data class="span title-2" value="4500">₦4,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Boiled yam rounds topped with peppered tomato and egg sauce, finished with fresh parsley.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Masa &amp; Pepper Soup"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Masa &amp; Pepper Soup</h3>
+
+                    <data class="span title-2" value="5000">₦5,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Northern-style fermented rice cakes paired with a warm, gingery beef pepper soup.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Agege Bread &amp; Omelette"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Agege Bread &amp; Omelette</h3>
+
+                    <data class="span title-2" value="4000">₦4,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Thick-cut Agege bread toasted in butter with a three-egg omelette, sausage, and ata rodo.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+          </ul>
+
+        </section>
+      </section>
+
+
+
+
+      <!-- 
+        - #APPETIZERS
+      -->
+
+      <section class="section menu" aria-labelledby="appetizers-label" id="appetizers">
+        <section class="container">
+
+          <p class="section-subtitle text-center label-2">Small Chops &amp; Starters</p>
+
+          <h2 class="headline-1 section-title text-center" id="appetizers-label">Appetizers</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Beef Suya Platter"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Beef Suya Platter</h3>
+
+                    <p class="badge label-1">New</p>
+
+                    <data class="span title-2" value="7500">₦7,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Char-grilled thinly sliced beef skewers coated in roasted yaji peanut spice with red onions and tomatoes.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-3.png" width="100" height="100" loading="lazy" alt="Catfish Pepper Soup"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Catfish Pepper Soup</h3>
+
+                    <data class="span title-2" value="8500">₦8,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Aromatic spicy broth infused with uda, uziza, scent leaf, and calabash nutmeg, simmered with fresh catfish.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Asun - Peppered Goat"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Asun - Peppered Goat</h3>
+
+                    <p class="badge label-1">Spicy</p>
+
+                    <data class="span title-2" value="8000">₦8,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Smoked goat meat tossed in a fiery blend of habanero, onion, and bell pepper.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Small Chops Platter"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Small Chops Platter</h3>
+
+                    <data class="span title-2" value="6000">₦6,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    A shareable mix of puff-puff, samosa, spring rolls, and peppered gizzard with a dipping sauce.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+          </ul>
+
+        </section>
+      </section>
+
+
+
+
+      <!-- 
+        - #MAIN DISHES
+      -->
+
+      <section class="section menu" aria-labelledby="mains-label" id="mains">
+        <section class="container">
+
+          <p class="section-subtitle text-center label-2">The Main Event</p>
+
+          <h2 class="headline-1 section-title text-center" id="mains-label">Main Dishes</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Smoky Jollof Rice"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Smoky Jollof Rice</h3>
+
+                    <p class="badge label-1">Seasonal</p>
+
+                    <data class="span title-2" value="9500">₦9,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Long-grain rice simmered in roasted tomato, red bell pepper, and scotch bonnet stew with grilled turkey and dodo.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Pounded Yam &amp; Egusi"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Pounded Yam &amp; Egusi</h3>
+
+                    <data class="span title-2" value="11000">₦11,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Smooth pounded yam paired with rich melon seed soup, ugu leaves, stockfish, and tender assorted beef.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Ofada Rice &amp; Ayamase"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Ofada Rice &amp; Ayamase</h3>
+
+                    <data class="span title-2" value="12000">₦12,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Unpolished Ofada rice served with green pepper designer stew, bleached palm oil, locust beans, and boiled egg.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Amala &amp; Ewedu Gbegiri"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Amala &amp; Ewedu Gbegiri</h3>
+
+                    <data class="span title-2" value="10500">₦10,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Classic yam flour swallow served with silky ewedu and spiced bean gbegiri soup, topped with braised goat meat.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Efo Riro &amp; Semolina"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Efo Riro &amp; Semolina</h3>
+
+                    <data class="span title-2" value="10000">₦10,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Rich spinach stew cooked with palm oil, locust beans, smoked fish, and assorted meat, served with semolina.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy" alt="Seafood Fried Rice"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Seafood Fried Rice</h3>
+
+                    <p class="badge label-1">Chef's Pick</p>
+
+                    <data class="span title-2" value="13500">₦13,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Wok-tossed rice with prawns, calamari, crab sticks, sweet corn, and a touch of soy and ginger.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+          </ul>
+
+        </section>
+      </section>
+
+
+
+
+      <!-- 
+        - #DRINKS
+      -->
+
+      <section class="section menu" aria-labelledby="drinks-label" id="drinks">
+        <section class="container">
+
+          <p class="section-subtitle text-center label-2">Something Chilled</p>
+
+          <h2 class="headline-1 section-title text-center" id="drinks-label">Drinks</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Chilled Zobo"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Chilled Zobo</h3>
+
+                    <p class="badge label-1">Chilled</p>
+
+                    <data class="span title-2" value="1500">₦1,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Hibiscus drink brewed with ginger, pineapple, and cloves, served over ice.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy" alt="Chapman"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Chapman</h3>
+
+                    <data class="span title-2" value="2500">₦2,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    The classic Nigerian mocktail - blackcurrant, orange, lemon, bitters, and plenty of ice.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Palm Wine Jug"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Palm Wine (Jug)</h3>
+
+                    <data class="span title-2" value="3000">₦3,000</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Freshly tapped palm wine served chilled in a jug - best shared with friends.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+            <li>
+              <article class="menu-card hover:card">
+
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Mango Smoothie"
+                    class="img-cover">
+                </figure>
+
+                <section>
+
+                  <header class="title-wrapper">
+                    <h3 class="title-3 card-title">Mango Smoothie</h3>
+
+                    <data class="span title-2" value="2500">₦2,500</data>
+                  </header>
+
+                  <p class="card-text label-1">
+                    Ripe mango blended with yoghurt, honey, and a squeeze of lime.
+                  </p>
+
+                </section>
+
+              </article>
+            </li>
+
+          </ul>
+
+        </section>
+      </section>
+
+
+
+
+      <!-- 
+        - #RESERVATION CTA
+      -->
+
+      <section class="section menu menu-cta text-center" aria-labelledby="menu-cta-label">
+        <section class="container">
+
+          <p class="section-subtitle label-2">Hungry Yet?</p>
+
+          <h2 class="headline-1 section-title" id="menu-cta-label">Reserve Your Table</h2>
+
+          <p class="section-text">
+            Book a table and let our kitchen take care of the rest. Walk-ins are welcome,
+            but reservations always get the best seat in the house.
+          </p>
+
+          <a href="./index.html#reservation" class="btn btn-primary">
+            <span class="text text-1">Book A Table</span>
+
+            <span class="text text-2" aria-hidden="true">Book A Table</span>
+          </a>
+
+        </section>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer section has-bg-image text-center"
+    style="background-image: url('./assets/images/footer-bg.jpg')">
+    <section class="container">
+
+      <section class="footer-top grid-list">
+
+        <section class="footer-brand has-before has-after">
+
+          <a href="./index.html" class="logo">
+            <img src="./assets/images/logo.svg" width="160" height="50" loading="lazy" alt="Uni-Cuisine home">
+          </a>
+
+          <address class="body-4">
+            Uni-Cuisine St, Delicious City, Abuja, Nigeria
+          </address>
+
+          <a href="mailto:booking@uni-cuisine.com" class="body-4 contact-link">booking@uni-cuisine.com</a>
+
+          <a href="tel:09058287426" class="body-4 contact-link">Booking Request : 09058287426</a>
+
+          <p class="body-4">
+            Open : <time>09:00 am</time> - <time>01:00 pm</time>
+          </p>
+
+          <figure class="wrapper" aria-hidden="true">
+            <hr class="separator">
+            <hr class="separator">
+            <hr class="separator">
+          </figure>
+
+          <p class="title-1">Get News & Offers</p>
+
+          <p class="label-1">
+            Subscribe us & Get <data class="span" value="25%">25% Off.</data>
+          </p>
+
+          <form action="" class="input-wrapper">
+            <p class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+
+              <input type="email" name="email_address" placeholder="Your email" autocomplete="off" class="input-field">
+            </p>
+
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1">Subscribe</span>
+
+              <span class="text text-2" aria-hidden="true">Subscribe</span>
+            </button>
+          </form>
+
+        </section>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="./index.html" class="label-2 footer-link hover-underline">Home</a>
+          </li>
+
+          <li>
+            <a href="./view-menu.html" class="label-2 footer-link hover-underline">Menus</a>
+          </li>
+
+          <li>
+            <a href="./index.html#about" class="label-2 footer-link hover-underline">About Us</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Our Chefs</a>
+          </li>
+
+          <li>
+            <a href="./index.html#reservation" class="label-2 footer-link hover-underline">Contact</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Facebook</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Instagram</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Twitter</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Youtube</a>
+          </li>
+
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Google Map</a>
+          </li>
+
+        </ul>
+
+      </section>
+
+      <section class="footer-bottom">
+
+        <!-- TODO: replace the GitHub URL below with your own profile or repository link -->
+        <p class="copyright">
+          &copy; 2026 Uni-Cuisine. All Rights Reserved | Crafted by <a href="https://github.com/your-username"
+            target="_blank" rel="noopener noreferrer" class="link">Code with Farid</a>
+        </p>
+
+      </section>
+
+    </section>
+  </footer>
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
