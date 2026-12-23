@@ -1,4 +1,4 @@
-Uni-Cuisine - Our Menu
+Uniabuja Restaurant - Our Menu
 
 Dedicated menu page added 13 Dec 2026. This file documents the page content and
 the links that connect it to index.html.
@@ -14,9 +14,9 @@ credit reads "Code with Farid" with a placeholder GitHub link.
 
 #---------- META ----------#
 
-title = Our Menu - Uni-Cuisine
+title = Our Menu - Uniabuja Restaurant
 
-meta description = Explore the full Uni-Cuisine menu - Nigerian breakfast, appetizers, main dishes and drinks.
+meta description = Explore the full Uniabuja Restaurant menu - Nigerian breakfast, appetizers, main dishes and drinks.
 
 favicon = ./favicon.svg
 
@@ -56,7 +56,7 @@ Category ids:
 
 background = ./assets/images/special-dish-banner.jpg
 
-subtitle = Uni-Cuisine Kitchen
+subtitle = Uniabuja Restaurant Kitchen
 
 title = Our Menu
 
@@ -257,7 +257,7 @@ footer About Us = ./index.html#about
 footer Contact = ./index.html#reservation
 social links = # (unchanged placeholders)
 
-footer copyright = &copy; 2026 Uni-Cuisine. All Rights Reserved | Crafted by Code with Farid
+footer copyright = &copy; 2026 Uniabuja Restaurant. All Rights Reserved | Crafted by Code with Farid
 footer credit link = https://github.com/your-username (placeholder, replace with your GitHub link)
 
 

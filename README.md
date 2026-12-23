@@ -1,14 +1,8 @@
-<!--
-  TODO: replace every "your-username/uni-cuisine" with your real GitHub
-  repository path. The same placeholder is used in the footer link of
-  index.html and view-menu.html.
--->
-
 <div align="center">
 
-  <img src="./assets/images/logo.svg" width="240" alt="Uni-Cuisine logo" />
+  <img src="./assets/images/logo.svg" width="240" alt="Uniabuja Restaurant logo" />
 
-  <h1>Uni-Cuisine</h1>
+  <h1>Uniabuja Restaurant</h1>
 
   <p><strong>A restaurant website rebuilt with semantic HTML — made to be read, navigated and understood by everyone.</strong></p>
 
@@ -26,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/your-username/uni-cuisine">
+  <a href="https://github.com/yuiitsu0/uniabuja-restaurant">
     <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View the source code on GitHub" />
   </a>
 </p>
@@ -55,7 +49,7 @@
 
 ## Overview
 
-**Uni-Cuisine** is a fully responsive Nigerian restaurant website built as the
+**Uniabuja Restaurant** is a fully responsive Nigerian restaurant website built as the
 Group 5 project on **semantic HTML and accessibility**.
 
 The starting point was the original Grilli restaurant template. Its markup was
@@ -184,7 +178,7 @@ opens the menu page, and the service cards deep-link to their category.
 ## Project structure
 
 ```text
-uni-cuisine/
+uniabuja-restaurant/
 ├── index.html                  # Home page
 ├── view-menu.html              # Full menu page
 ├── index.txt                   # Home page content and link reference
@@ -211,10 +205,10 @@ No package manager or build step is required.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/uni-cuisine.git
+git clone https://github.com/yuiitsu0/uniabuja-restaurant.git
 
 # 2. Enter the project folder
-cd uni-cuisine
+cd uniabuja-restaurant
 ```
 
 Then open **`index.html`** in your browser.
@@ -234,13 +228,8 @@ and visit `http://localhost:8000`.
 
 The complete source code lives on GitHub.
 
-> **[github.com/your-username/uni-cuisine](https://github.com/your-username/uni-cuisine)**
+> **[github.com/yuiitsu0/uniabuja-restaurant](https://github.com/yuiitsu0/uniabuja-restaurant)**
 
-<!--
-  Replace "your-username/uni-cuisine" with your GitHub username and repository
-  name. The footer credit in index.html and view-menu.html uses the same
-  placeholder URL.
--->
 
 | Link | Where to update it |
 | --- | --- |

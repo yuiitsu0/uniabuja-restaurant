@@ -1,4 +1,4 @@
-Uni-Cuisine - Amazing & Delicious Food
+Uniabuja Restaurant - Amazing & Delicious Food
 
 A fully responsive, accessible Nigerian restaurant website built with semantic HTML, CSS and JavaScript.
 
@@ -6,9 +6,9 @@ A fully responsive, accessible Nigerian restaurant website built with semantic H
 
 #---------- META ----------#
 
-title = Uni-Cuisine - Amazing & Delicious Food
+title = Uniabuja Restaurant - Amazing & Delicious Food
 
-meta description = Uni-Cuisine - a fully responsive, accessible Nigerian restaurant website built with semantic HTML, CSS and JavaScript.
+meta description = Uniabuja Restaurant - a fully responsive, accessible Nigerian restaurant website built with semantic HTML, CSS and JavaScript.
 
 favicon = ./favicon.svg
 
@@ -43,14 +43,14 @@ reservation section id = reservation (used by ./index.html#reservation)
 
 #---------- PRELOADER ----------#
 
-UNI-CUISINE
+Uniabuja Restaurant
 
 
 
 #---------- TOP BAR ----------#
 
 <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
-Uni-Cuisine St, Delicious City, Abuja, Nigeria
+Uniabuja Restaurant St, Delicious City, Abuja, Nigeria
 
 <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
 Daily : 8.00 am to 10.00 pm
@@ -60,15 +60,15 @@ href = tel:09058287426
 09058287426
 
 <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
-href = mailto:booking@uni-cuisine.com
-booking@uni-cuisine.com
+href = mailto:booking@uniabujarestaurant.com
+booking@uniabujarestaurant.com
 
 
 
 #---------- HEADER ----------#
 
 src = ./assets/images/logo.svg (160 x 50)
-alt = Uni-Cuisine - Home
+alt = Uniabuja Restaurant - Home
 
 aria-label = close menu
 <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
@@ -81,12 +81,12 @@ Contact
 
 Visit Us
 
-Uni-Cuisine St, Delicious City,
+Uniabuja Restaurant St, Delicious City,
 Abuja, Nigeria
 
 Open: 9.30 am - 2.30pm
 
-booking@uni-cuisine.com
+booking@uniabujarestaurant.com
 
 Booking Request
 
@@ -375,7 +375,7 @@ Booking Request
 
 Location
 
-Uni-Cuisine St, Delicious City,
+Uniabuja Restaurant St, Delicious City,
 Abuja, Nigeria
 
 Lunch Time
@@ -464,11 +464,11 @@ View Our Blog
 background = ./assets/images/footer-bg.jpg
 
 src = ./assets/images/logo.svg (160 x 50)
-alt = Uni-Cuisine home
+alt = Uniabuja Restaurant home
 
-Uni-Cuisine St, Delicious City, Abuja, Nigeria
+Uniabuja Restaurant St, Delicious City, Abuja, Nigeria
 
-booking@uni-cuisine.com
+booking@uniabujarestaurant.com
 
 Booking Request : 09058287426
 
@@ -496,7 +496,7 @@ Twitter
 Youtube
 Google Map
 
-&copy; 2026 Uni-Cuisine. All Rights Reserved | Crafted by
+&copy; 2026 Uniabuja Restaurant. All Rights Reserved | Crafted by
 
 https://github.com/your-username
 

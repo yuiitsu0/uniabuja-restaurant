@@ -22,16 +22,16 @@ Ionicon
 ## Colors
 
 ``` css
---gold-crayola: hsl(38, 61%, 73%);
+--sage-green: #87c99a;
 --quick-silver: hsla(0, 0%, 65%, 1);
 --davys-grey: hsla(30, 3%, 34%, 1);
---smoky-black-1: hsla(40, 12%, 5%, 1);
---smoky-black-2: hsla(30, 8%, 5%, 1);
---smoky-black-3: hsla(0, 3%, 7%, 1);
---eerie-black-1: hsla(210, 4%, 9%, 1);
---eerie-black-2: hsla(210, 4%, 11%, 1);
---eerie-black-3: hsla(180, 2%, 8%, 1);
---eerie-black-4: hsla(0, 0%, 13%, 1);
+--smoky-black-1: #0b150e;
+--smoky-black-2: #0c140f;
+--smoky-black-3: #101a13;
+--eerie-black-1: #151e18;
+--eerie-black-2: #19251d;
+--eerie-black-3: #101913;
+--eerie-black-4: #202c23;
 --white: hsla(0, 0%, 100%, 1);
 --white-alpha-20: hsla(0, 0%, 100%, 0.2);
 --white-alpha-10: hsla(0, 0%, 100%, 0.1);
@@ -124,7 +124,7 @@ main breakpoints. A full write-up also sits at the top of `assets/css/style.css`
 
 | Query | Target | What it changes |
 | --- | --- | --- |
-| `max-width: 479px` | small phones | preloader wordmark size + tracking so "UNI-CUISINE" fits |
+| `max-width: 479px` | small phones | preloader wordmark size + tracking so "Uniabuja Restaurant" fits |
 | `max-width: 359px` | very small phones | tighter gutters, button padding, hero button, subtitle tracking |
 | `min-width: 575px` | large phones | topbar appears; larger body type and section spacing |
 | `min-width: 768px` | tablets | two-column grids, hero arrows, two-column footer |
@@ -224,7 +224,7 @@ no new framework or component library is involved.
 ```
 
 - `.page-hero` is a compact banner, not a second full-height hero. The photo is
-  supplied inline with `has-bg-image`; the gradient overlay keeps the gold and
+  supplied inline with `has-bg-image`; the gradient overlay keeps the sage green and
   white type readable.
 - `.page-hero-nav` holds the category jump links and wraps on narrow screens.
 - `.menu[id]` gives each category a scroll margin so the fixed header does not
