@@ -1146,7 +1146,9 @@ body.nav-active { overflow: hidden; }
 }
 
 .menu-card .card-banner {
-  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  flex: 0 0 100px;
   border-radius: var(--radius-24);
 }
 
