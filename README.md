@@ -263,7 +263,7 @@ The complete source code lives on GitHub.
 
 ## Screenshot
 
-![Uni-Cuisine desktop preview](./readme-images/desktop.png)
+![UniAbuja Restaurant desktop preview](./readme-images/desktop.png)
 
 ---
 
